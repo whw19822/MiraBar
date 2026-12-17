@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "在本机显示镜面预览，按下快门时拍照。";
+"NSMicrophoneUsageDescription" = "仅在开启麦克风测试时显示实时音量，不保存声音。";
+"NSPhotoLibraryAddUsageDescription" = "仅在你点按存入照片时，将当前照片和标注添加到系统照片图库。";
